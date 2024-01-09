@@ -9,9 +9,10 @@ If you'd like to contact me, feel free to send an email to ashenafee.mandefro@ma
 
 # Journal
 
-You can access my journal logs from going through this course's content below:
+You can access my journal logs by going through this course's content below:
 
 1. [[Starting the wiki | 1 ‐ Starting the wiki]]
+2. [[Configuring Docker on my PC (Linux) | 2 ‐ Configuring Docker on my PC (Linux)]]
 
 # License
 
