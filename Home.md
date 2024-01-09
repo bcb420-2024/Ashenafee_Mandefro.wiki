@@ -1,4 +1,5 @@
-### About
+# About
+
 My name's Ashenafee, but most people know me as Ash! I'm currently in my fourth year, pursuing a specialist in Bioinformatics and Computational Biology and a Neuroscience/Computer Science double major. My BCB430 project revolves around using web technologies to create a program for zebrafish behavioural analyses with the [Lin Lab](https://lin.csb.utoronto.ca/), and I find it fun to weave more modern paradigms (i.e., web applications) into science (despite it being hacky sometimes 😅)!
 
 If you want to know more about me, check out my website [here](https://www.ashenafee.com)!
@@ -6,6 +7,12 @@ If you want to know more about me, check out my website [here](https://www.ashen
 ### Contact Information
 If you'd like to contact me, feel free to send an email to ashenafee.mandefro@mail.utoronto.ca.
 
-### License
+# Journal
+
+You can access my journal logs from going through this course's content below:
+
+1. [[Starting the wiki | 1 ‐ Starting the wiki]]
+
+# License
 
 This work is licensed under a [Creative Commons Attribution 4.0 International License](https://creativecommons.org/licenses/by/4.0/).
