@@ -1,0 +1,1 @@
+After being notified that my repository was created, I added a Wiki. The wiki contains a short bit of background about myself with links for those who want to explore. It also contains my contact information, if necessary.
