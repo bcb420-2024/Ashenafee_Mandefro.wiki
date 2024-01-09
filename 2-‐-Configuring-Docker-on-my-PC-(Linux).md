@@ -59,8 +59,10 @@ docker pull risserlin/bcb420-base-image
 
 2. Run the container.
 ```sh
-docker run -e PASSWORD=...  -v "$(pwd)":/home/rstudio/projects -p 8787:8787 risserlin/bcb420-base-image
+docker run -e PASSWORD=... -v "$(pwd)":/home/rstudio/projects -p 8787:8787 risserlin/bcb420-base-image
 ```
+
+After the container was running, I visited http://localhost:8787 in my browser, signed in to the web RStudio using `rstudio` as the username, and entered for `PASSWORD` (above) as my password. In this environment, I created a throwaway RNotebook, saved it, double-checked if it saved on my filesystem, and if I could access it again after restarting the container.
 
 ## Version Control (VCS)
 
