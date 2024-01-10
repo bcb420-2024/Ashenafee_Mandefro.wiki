@@ -62,7 +62,13 @@ docker pull risserlin/bcb420-base-image
 docker run -e PASSWORD=... -v "$(pwd)":/home/rstudio/projects -p 8787:8787 risserlin/bcb420-base-image
 ```
 
-After the container was running, I visited http://localhost:8787 in my browser, signed in to the web RStudio using `rstudio` as the username, and entered for `PASSWORD` (above) as my password. In this environment, I created a throwaway RNotebook, saved it, double-checked if it saved on my filesystem, and if I could access it again after restarting the container.
+After the container was running, I visited http://localhost:8787 in my browser, signed in to the web RStudio using `rstudio` as the username, and entered `PASSWORD` (above) as my password.
+
+## Fixing Permissions
+
+In this environment, I tried to create a throwaway RNotebook but was getting permission errors when attempting to create the file in the base directory and also the `projects/` directory. After some digging, I came across [this](https://stackoverflow.com/a/44142648) comment on StackOverflow which taught me to suffix the volume part of the `docker run` command with `:z` since my system uses SELinux (I didn't know this prior). I'm not too sure what SELinux is, but for this activity, I didn't explore it further.
+
+Once I was able to save and edit files (and view them in my host OS), I created a throwaway RNotebook, saved it, double-checked if it saved on my filesystem, and if I could access it again after restarting the container.
 
 ## Version Control (VCS)
 
