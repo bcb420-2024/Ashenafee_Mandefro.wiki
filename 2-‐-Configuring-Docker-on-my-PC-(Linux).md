@@ -6,9 +6,11 @@ After being notified that my repository was created, I added a Wiki. The wiki co
 
 To set up Docker on my PC, ideally integrated with VCS so I can work from my laptop when I'm on-the-go.
 
-## Estimated Time Commitment
+## Time Commitment
 
-1 hour
+|   Estimated   |   Actual   |
+| ------------- | ---------- |
+|   60 minutes  | 30 minutes |
 
 # Content
 
