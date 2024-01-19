@@ -82,7 +82,7 @@ Although I didn't do the explicit installation during this activity, I remember 
 
 # What's Next?
 
-- [ ] Configure Docker on my MacBook.
+- [x] [[Configure Docker on my MacBook. | 3 ‐ Configuring Docker on my MacBook (arm64)]]
 - [ ] Begin going through the R basics course content.
 
 # License
