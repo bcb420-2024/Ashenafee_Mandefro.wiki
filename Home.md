@@ -13,6 +13,7 @@ You can access my journal logs by going through this course's content below:
 
 1. [[Starting the wiki | 1 ‐ Starting the wiki]]
 2. [[Configuring Docker on my PC (Linux) | 2 ‐ Configuring Docker on my PC (Linux)]]
+3. [[Configuring Docker on my MacBook (arm64) | 3 ‐ Configuring Docker on my MacBook (arm64)]]
 
 # License
 
