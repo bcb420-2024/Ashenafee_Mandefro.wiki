@@ -31,7 +31,7 @@ RUN install2.r \
 # Install DESeq2
 RUN R -e 'BiocManager::install(c("DESeq2"))'
 ```
-You can also download the Dockerfile [here](). I created the image using the following command with my terminal already focused on the directory containing the Dockerfile:
+You can also download the Dockerfile [here](https://github.com/bcb420-2024/Ashenafee_Mandefro/blob/main/Homework%201/Dockerfile). I created the image using the following command with my terminal already focused on the directory containing the Dockerfile:
 ```sh
 docker build -t bcb410-a1 .
 ```
