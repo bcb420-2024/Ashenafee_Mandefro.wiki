@@ -69,6 +69,7 @@ I chose [GSE168797](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE168797
 The dataset contains two supplementary files:
 
 | Filename | Format |
+| --- | --- |
 | [GSE168797_CBDV_raw_counts.txt.gz](https://www.ncbi.nlm.nih.gov/geo/download/?acc=GSE168797&format=file&file=GSE168797%5FCBDV%5Fraw%5Fcounts%2Etxt%2Egz)	| TXT |
 | [GSE168797_Raw_gene_counts_matrix.txt.gz](https://www.ncbi.nlm.nih.gov/geo/download/?acc=GSE168797&format=file&file=GSE168797%5FRaw%5Fgene%5Fcounts%5Fmatrix%2Etxt%2Egz) | TXT |
 
