@@ -15,6 +15,7 @@ You can access my journal logs by going through this course's content below:
 2. [[Configuring Docker on my PC (Linux) | 2 ‐ Configuring Docker on my PC (Linux)]]
 3. [[Configuring Docker on my MacBook (arm64) | 3 ‐ Configuring Docker on my MacBook (arm64)]]
 4. [[Creating my first Dockerfile & working with it | 4 ‐ Creating my first Dockerfile & working with it]]
+5. [[Searching for and selecting a dataset | 5 ‐ Searching for and selecting a dataset]]
 
 # License
 
