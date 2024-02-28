@@ -6,9 +6,9 @@ This entry corresponds to my submission for the second [journal homework assignm
 
 ## Time Commitment
 
-|   Estimated   |   Actual   |
-| ------------- | ---------- |
-|  120 minutes  |  |
+|   Estimated   |    Actual   |
+| ------------- | ----------- |
+|  120 minutes  | 360 minutes |
 
 # Content
 
@@ -30,15 +30,15 @@ To preface this section, the search for a good source took quite some effort, as
 From my searching through Gemini and some external research as well (mainly clicking through the sources of the larger databases), I found the following services:
 **[AllianceMine](https://www.alliancegenome.org/bluegenes/alliancemine)**
 
-Add reasoning
+This resource comes from the same family of databases (see HumanMine below) as the other "-Mine" browsers. I didn't pursue this one further because it has an assortment of data across species, and after finding HumanMine, I found that this would've been redundant and less specific, if anything.
 
 **[Alliance of Genome Resources](https://www.alliancegenome.org/)**
 
-Add reasoning
+This is a database that aggregates information from several sources (including WormBase, FlyBase, ZFIN, and MGI). It's a good resource for finding information on genes across species, and was familiar to PubMed/Ensembl in terms of browsing/finding information on a gene. However, it provides a better UX (in my opinion) to the other two sources which is why it was more promising (and it has an API).
 
 **[AmiGO 2](https://amigo.geneontology.org)**
 
-Add reasoning
+Although this browser was simple enough, I believe it falls under "Gene Ontology (GO)" which we cannot use as a source. Furthermore, it wasn't immediately clear which info lies where on a page for a gene.
 
 **[DAVID](https://david.ncifcrf.gov/home.jsp)**
 
@@ -109,21 +109,59 @@ Below are the results of my examination using RHO:
 
 #### 1. What sort of data is it? What sort of information does it offer us?
 
+HumanMine is a database that aggregates information on human genes from multiple sources (similar to PubMed and Ensembl). It offers information on the different ontological domains (molecular function, biological process, cellular component) and the diseases a gene might be implicated in.
+
+In addition to these features, it also offers integrated browsers for genomic features with tables of features like introns, exons, transcripts, and UTRs, for example. There's also features to examine homology, pathways, interaction browsers (i.e., for networks), and more!
+
 #### 2. When and where was it published? Was it published?
+
+HumanMine is a relatively new database, and it's a part of the InterMine project. The InterMine project aims to provide a standard interface for accessing and manipulating complex biological data, with support for fine levels of querying through its query builder interface, shared by all the "-Mine" databases. HumanMine takes the InterMine platform, and tailors the data it hosts to human genes.
+
+The corresponding paper for HumanMine was published on July 12, 2022 in "Database", whereas the InterMine project has been around for longer, with it being published in "Bioinformatics" on September 27, 2012. The citations for both projects are below:
+
+**HumanMine**
+
+Lyne, R., Bazaga, A., Butano, D., Contrino, S., Heimbach, J., Hu, F., Kalderimis, A., Lyne, M., Reierskog, K., Stepan, R., Sullivan, J., Wise, A., Yehudi, Y., & Micklem, G. (2022). HumanMine: advanced data searching, analysis and cross-species comparison. In Database (Vol. 2022). Oxford University Press (OUP). https://doi.org/10.1093/database/baac054
+
+**InterMine**
+
+Smith, R. N., Aleksic, J., Butano, D., Carr, A., Contrino, S., Hu, F., Lyne, M., Lyne, R., Kalderimis, A., Rutherford, K., Stepan, R., Sullivan, J., Wakeling, M., Watkins, X., & Micklem, G. (2012). InterMine: a flexible data warehouse system for the integration and analysis of heterogeneous biological data. In Bioinformatics (Vol. 28, Issue 23, pp. 3163–3165). Oxford University Press (OUP). https://doi.org/10.1093/bioinformatics/bts577
 
 #### 3. Is this annotation set updated regularly or is it a static source?
 
+The HumanMine database is updated regularly from external sources (as it aggregates all the data together under one interface). The database was last updated on February 2022, and information on the versions on each dataset/source used also has their last update date available as well.
+
 #### 4. Where can I find this data? (link to the download web address or ftp site or publication where it can be found)
+
+All the data that HumanMine has available can be accessed through its [web app](https://www.humanmine.org/humanmine). Advanced queries can be created using the [Query Builder](https://www.humanmine.org/humanmine/querybuilder) which allow for fetching only the specified attributes of the data that are needed.
+
+Furthermore, basic searching (i.e., for those who aren't acquainted with the data model structure) can be done using the [InterMine browser](http://data-browser.apps.intermine.org/) with the HumanMine selected as the "mine" to browse. Through accessing the InterMine browser, the GO annotation data can be downloaded by:
+
+1. Selecting `HumanMine` as the "Mine".
+2. Selecting `GO Annotation` as the "View" to focus on.
+3. Clicking the "Export" button on the table that loads at the bottom of the page.
+
+![image](https://github.com/bcb420-2024/Ashenafee_Mandefro/assets/20289287/cff42dbb-0dd0-41c2-a922-b99c21ab0f09)
 
 #### 5. How is the data formatted and released? Does it exist in some sort of standard file format?
 
+The data format can be selected through the InterMine interface when the "Export" button is clicked. It can be downloaded in `.tsv` or `.csv` format which are both standard forms with common delimiters that have parsers in many languages for data science.
+
+![image](https://github.com/bcb420-2024/Ashenafee_Mandefro/assets/20289287/65981aa3-c7b4-4539-aa4c-20b206012367)
+
 #### 6. What identifiers are associated with these annotations?
+
+For the gene ontology terms, the identifiers are the same ones from GO (i.e., `	GO:0000139` for "Golgi membrane"). For the diseases, the identifiers are the same ones from OMIM (i.e., `OMIM:136880` for "FUNDUS ALBIPUNCTATUS").
 
 # Conclusions
 
+At first I found this assignment/task confusing to jump into, especially given that at some point, different databases will cross-reference the same data. This left me wondering how I could possibly find something that wasn't listed on the wiki.
+
+However, this also led me to explore many new sources/apps/tools that I never would've had the chance to, as I typically default to GenBank/Ensembl for this sort of work. I found that for the data required, the HumanMine database provides it in a friendly way with API access as well! Seeing that I wanted to learn to use something new, HumanMine will be how I proceed for fetching data from here on out.
+
 # What's Next?
 
-- [ ] 
+- [ ] Catch up with lectures
 
 # License
 
