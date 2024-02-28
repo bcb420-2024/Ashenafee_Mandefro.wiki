@@ -28,6 +28,7 @@ After some more back and forth prompting, I realized that this was a dead end an
 To preface this section, the search for a good source took quite some effort, as you can tell by the amount of tabs... 😅
 
 From my searching through Gemini and some external research as well (mainly clicking through the sources of the larger databases), I found the following services:
+
 **[AllianceMine](https://www.alliancegenome.org/bluegenes/alliancemine)**
 
 This resource comes from the same family of databases (see HumanMine below) as the other "-Mine" browsers. I didn't pursue this one further because it has an assortment of data across species, and after finding HumanMine, I found that this would've been redundant and less specific, if anything.
