@@ -75,7 +75,7 @@ I've used PANTHER in HMB310: Laboratory in Neuroscience to classify which ontolo
 
 **[Rat Genome Database (RGD)](https://rgd.mcw.edu/)**
 
-Although explicitly named for rats, I came across this database (and added it to my list of things to search) when I was browsing [...](). It mentioned one of the sources it was pulling from was RGD, so I decided to check it out. It contains information aggregated from other sources and does include ontology + disease associations (ClinVar, CTD, MGI, OMIM). However, since it's a database with a focus on rats, my worry is some things will be missing (i.e., the human-specific diseases that a gene might be implicated in)/not available because I would assume the priority of update goes to rat-specific information and human-specific content is added as an afterthought.
+Although explicitly named for rats, I came across this database (and added it to my list of things to search) when I was browsing the [Alliance of Genome Resources browser](https://www.alliancegenome.org/bluegenes/alliancemine). It mentioned one of the sources it was pulling from was RGD, so I decided to check it out. It contains information aggregated from other sources and does include ontology + disease associations (ClinVar, CTD, MGI, OMIM). However, since it's a database with a focus on rats, my worry is some things will be missing (i.e., the human-specific diseases that a gene might be implicated in)/not available because I would assume the priority of update goes to rat-specific information and human-specific content is added as an afterthought.
 
 ---
 
