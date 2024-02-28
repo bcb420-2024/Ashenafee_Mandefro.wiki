@@ -152,7 +152,7 @@ The data format can be selected through the InterMine interface when the "Export
 
 #### 6. What identifiers are associated with these annotations?
 
-For the gene ontology terms, the identifiers are the same ones from GO (i.e., `	GO:0000139` for "Golgi membrane"). For the diseases, the identifiers are the same ones from OMIM (i.e., `OMIM:136880` for "FUNDUS ALBIPUNCTATUS").
+For the gene ontology terms, the identifiers are the same ones from GO (i.e., `GO:0000139` for "Golgi membrane"). For the diseases, the identifiers are the same ones from OMIM (i.e., `OMIM:136880` for "FUNDUS ALBIPUNCTATUS").
 
 # Conclusions
 
