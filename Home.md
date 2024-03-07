@@ -18,6 +18,7 @@ You can access my journal logs by going through this course's content below:
 5. [[Searching for and selecting a dataset | 5 ‐ Searching for and selecting a dataset]]
 6. [[Working through Assignment 1 | 6 ‐ Working through Assignment 1]]
 7. [[Searching for and selecting an annotation source | 7 ‐ Searching for and selecting an annotation source]]
+8. [[Getting acquainted with using G:Profiler | 8 ‐ Getting acquainted with using G:Profiler]]
 
 # License
 
