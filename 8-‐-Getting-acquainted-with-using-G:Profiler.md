@@ -4,6 +4,8 @@ This entry corresponds to my submission for the fourth [journal homework assignm
 
 ## Objective
 
+The objective of this assignment was to use G:Profiler to analyze the provided [list of genes](https://github.com/bcb420-2020/Student_Wiki/blob/master/genelist.txt) and answer some questions about the results. In answering the questions, the hope is to become acquainted with G:Profiler.
+
 ## Time Commitment
 
 |   Estimated   |   Actual    |
