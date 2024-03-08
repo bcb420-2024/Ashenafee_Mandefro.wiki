@@ -90,9 +90,9 @@ That is, limiting the size of the genesets to be between 5 and 200 genes removes
 
 ### 5. Which of the 4 ovarian cancer expression subtypes do you think this list represents?
 
-To get acquainted with the different subtypes, I looked up the dataset being used in class (GSE) and went to its corresponding publication. In that article, I searched for mention of "four" and found an article discussing the different subtypes of ovarian cancer<sup>1</sup>. The article mentions that the four molecular subtypes are **immunoreactive**, **differentiated**, **proliferative**, and **mesenchymal**.
+To get acquainted with the different subtypes, I looked up the dataset being used in class ([GSE240829](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE240829])) and went to its corresponding publication<sup>1</sup>. In that article, I searched for mention of "four" and found an article discussing the different subtypes of ovarian cancer<sup>2</sup>. The article mentions that the four molecular subtypes are **immunoreactive**, **differentiated**, **proliferative**, and **mesenchymal**.
 
-Since the genes in our query are associated with immune system processes, I think this list represents the immunoreactive subtype. Furthermore, the paper mentions that the immunoreactive subtype is characterized by the expression of CXCL11, CXCL10, and CXCR3 - all of which are in our query<sup>1</sup>.
+Since the genes in our query are associated with immune system processes, I think this list represents the immunoreactive subtype. Furthermore, the paper mentions that the immunoreactive subtype is characterized by the expression of CXCL11, CXCL10, and CXCR3 - all of which are in our query<sup>2</sup>.
 
 ### 6. Is TFEC (ENSG00000105967) annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with it g:profiler?
 
@@ -181,7 +181,9 @@ This assignment was a nice, simple introduction to using G:Profiler. I liked how
 
 # References
 
-1. Integrated genomic analyses of ovarian carcinoma. Nature. 2011;474(7353):609–615. http://dx.doi.org/10.1038/nature10166. doi:10.1038/nature10166
+1. Gull N, Jones MR, Peng P-C, Coetzee SG, Silva TC, Plummer JT, Reyes ALP, Davis BD, Chen SS, Lawrenson K, et al. DNA methylation and transcriptomic features are preserved throughout disease recurrence and chemoresistance in high grade serous ovarian cancers. Journal of Experimental &amp; Clinical Cancer Research. 2022;41(1). http://dx.doi.org/10.1186/s13046-022-02440-z. doi:10.1186/s13046-022-02440-z
+
+2. Integrated genomic analyses of ovarian carcinoma. Nature. 2011;474(7353):609–615. http://dx.doi.org/10.1038/nature10166. doi:10.1038/nature10166
 
 # License
 
