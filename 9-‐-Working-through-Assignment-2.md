@@ -18,6 +18,16 @@ To complete an analysis of the trends that are shown in my gene expression datas
 
 To start with Assignment 2, I copied over some structural elements from the previous assignment. This includes things like the RMarkdown template (i.e., the properties at the top of the document) and setting up files like the `.bib` and `.csl` files for reference purposes later on.
 
+## Providing Background Information
+
+Since we're doing Assignment 2 assuming the reader would not have seen Assignment 1, I spent about 1 hour going over some basic concepts that would be touched on more in my report. These concepts include:
+
+- Phytocannabinoids
+- Cannabidiol
+- SARS-CoV-2
+
+I also provided a short section on the main findings of the paper as well as a copy of the table I used in a previous journal entry to lay out the important bits of the dataset.
+
 # Conclusions
 
 
