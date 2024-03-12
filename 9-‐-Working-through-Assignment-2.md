@@ -28,6 +28,10 @@ Since we're doing Assignment 2 assuming the reader would not have seen Assignmen
 
 I also provided a short section on the main findings of the paper as well as a copy of the table I used in a previous journal entry to lay out the important bits of the dataset. I've found it great to keep my citations organized from the start and have been using [Zotero](https://www.zotero.org/) with the [Better BibTeX](https://retorque.re/zotero-better-bibtex/) plugin to keep everything in order. The great thing is that I can export my citations to a `.bib` file and keep that `.bib` file continuously updated based on the contents of my Zotero collection.
 
+## Configuring Linters
+
+I wanted to configure the linters for my environment - especially since I kept getting highlights for having my indents at 4 spaces instead of 2 (I prefer 4). I followed [this](https://lintr.r-lib.org/articles/lintr.html#configuring-linters) guide to set up my `.lintr` file and then I was good to go.
+
 # Conclusions
 
 
