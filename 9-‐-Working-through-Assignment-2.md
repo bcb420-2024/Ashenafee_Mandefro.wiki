@@ -32,6 +32,16 @@ I also provided a short section on the main findings of the paper as well as a c
 
 I wanted to configure the linters for my environment - especially since I kept getting highlights for having my indents at 4 spaces instead of 2 (I prefer 4). I followed [this](https://lintr.r-lib.org/articles/lintr.html#configuring-linters) guide to set up my `.lintr` file and then I was good to go.
 
+## Continuing from Assignment 1
+
+Since Assignment 2 is a continuation of the work done in Assignment 1, the first portion I completed was offering some background on the work done in the previous assignment. I discussed some of the key results from data cleaning (i.e., the number of genes before and after cleaning) and reasoning behind data normalization (including the plots from Assignment 1 to visualize the normalized results).
+
+Additionally, since I did not include an MDS plot in Assignment 1, I included one this time around to help inform how I would proceed with my differential expression analysis and the main parts of Assignment 2. I created two MDS plots - one to show how the samples clustered by treatment, and another to show their clustering by infection-status.
+
+## Differential Expression Analysis
+
+Assignment 2 required creation of a dispersion plot and a mean-variance plot, both of which were straightforward to produce given the instructions from the lecture material. Initially I faced difficulty with my dispersion plot, where I had a sparse amount of data points on the plot. However, I noticed that I was plotting the wrong data only after rewatching the lecture material and discussing with friends.
+
 # Conclusions
 
 
