@@ -48,6 +48,65 @@ This step was a stressful one because I couldn't find my genes of interest in th
 
 For example, `PERK` was a symbol I was searching for in the data but couldn't find. I looked for it on the HGNC website, but couldn't find any working synonyms, with the results only showing me `PERK` and `PEK`. In a last ditch effort, I searched for the gene on the Ensembl website and found that it has `EIF2AK3` as a synonym (which also links to the HGNC website, weirdly enough). I searched for `EIF2AK3` in my cleaned data and found that it was there, which was a huge relief.
 
+### Plot Construction
+
+A lot of my code when creating the plots was pretty similar, and so I believe that the steps I take to construct those plots can be abstracted to a function which can be called repeatedly rather than reusing the same snippet of code over and over again. For example, I can configure a snippet like below:
+```r
+# Define the genes of interest
+genes_of_interest <- c("ERN1", "EIF2AK3", "ATF6")
+
+# Create a data frame of the results
+results <- data.frame(
+    Gene = rownames(top_cbd_healthy_vs_veh_healthy$table),
+    logFC = top_cbd_healthy_vs_veh_healthy$table$logFC,
+    PValue = top_cbd_healthy_vs_veh_healthy$table$PValue,
+    FDR = top_cbd_healthy_vs_veh_healthy$table$FDR,
+    Significant = ifelse(
+        (top_cbd_healthy_vs_veh_healthy$table$FDR < 0.05) & abs(top_cbd_healthy_vs_veh_healthy$table$logFC) > 1,
+        "Significant",
+        "Not Significant"
+    ),
+    Interest = ifelse(
+        rownames(top_cbd_healthy_vs_veh_healthy$table) %in% genes_of_interest,
+        "Of Interest",
+        "Not of Interest"
+    ),
+    Regulation = ifelse(
+        (top_cbd_healthy_vs_veh_healthy$table$logFC > 1) & (top_cbd_healthy_vs_veh_healthy$table$FDR < 0.05),
+        "Upregulated",
+        ifelse(
+            (top_cbd_healthy_vs_veh_healthy$table$logFC < -1) & (top_cbd_healthy_vs_veh_healthy$table$FDR < 0.05),
+            "Downregulated",
+            "Not Significant"
+        )
+    )
+)
+
+# Plot the volcano plot
+ggplot2::ggplot(
+    results,
+    ggplot2::aes(x = logFC, y = -log10(FDR), color = Regulation, shape = Interest)
+) +
+    ggplot2::geom_point(alpha = 0.5) +
+    ggplot2::geom_point(data = subset(results, Interest == "Of Interest"),
+                        ggplot2::aes(fill = Gene), alpha = 1.0, pch = 21) +
+    ggplot2::geom_hline(yintercept = -log10(0.05), linetype = "dashed") +
+    ggplot2::geom_vline(xintercept = c(-1, 1), linetype = "dashed") +
+    ggplot2::labs(
+        title = "Expression in CBD-treated vs DMSO-treated Healthy A549 Cells",
+        x = "Log2 Fold Change",
+        y = "-log10 FDR",
+        color = "Significance",
+        fill = "Gene",
+        shape = "Gene of Interest"
+    ) +
+    ggplot2::scale_color_manual(values = c("Upregulated" = "red", "Downregulated" = "hotpink", "Not Significant" = "grey")) +
+    ggplot2::scale_fill_manual(values = c("ERN1" = "purple", "EIF2AK3" = "cyan", "ATF6" = "green")) +
+    ggplot2::scale_shape_manual(values = c(16, 17)) +
+    ggplot2::theme_minimal()
+```
+To be refactored to a function that takes in arguments like the genes of interest, plot title, and top hits data. This could have been repeated everytime I created a volcano plot, and will be something I consider in my future pipelines/scripts.
+
 ## Over-representation Analysis
 
 This was my first time using the g:Profiler R package because in previous excercises, I only used the web tool. However, I used the guide linked in our course modules to get acquainted with the package and was able to produce the results I needed. It wasn't too different from the flow of using the web app which made the learning curve a lot more manageable.
