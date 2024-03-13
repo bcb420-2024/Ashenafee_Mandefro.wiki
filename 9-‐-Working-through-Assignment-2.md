@@ -8,9 +8,9 @@ To complete an analysis of the trends that are shown in my gene expression datas
 
 ## Time Commitment
 
-|   Estimated    |   Actual    |
-| -------------  | ----------- |
-|  400 minutes   |     minutes |
+|   Estimated    |   Actual     |
+| -------------  | ------------ |
+|  400 minutes   |  600 minutes |
 
 # Content
 
@@ -20,7 +20,7 @@ To start with Assignment 2, I copied over some structural elements from the prev
 
 ## Providing Background Information
 
-Since we're doing Assignment 2 assuming the reader would not have seen Assignment 1, I spent about 1 hour going over some basic concepts that would be touched on more in my report. These concepts include:
+Since we're doing Assignment 2 assuming that the reader would not have seen Assignment 1, I spent about 1 hour going over some basic concepts that would be touched on more in my report. These concepts include:
 
 - Phytocannabinoids
 - Cannabidiol
@@ -48,8 +48,21 @@ This step was a stressful one because I couldn't find my genes of interest in th
 
 For example, `PERK` was a symbol I was searching for in the data but couldn't find. I looked for it on the HGNC website, but couldn't find any working synonyms, with the results only showing me `PERK` and `PEK`. In a last ditch effort, I searched for the gene on the Ensembl website and found that it has `EIF2AK3` as a synonym (which also links to the HGNC website, weirdly enough). I searched for `EIF2AK3` in my cleaned data and found that it was there, which was a huge relief.
 
+## Over-representation Analysis
+
+This was my first time using the g:Profiler R package because in previous excercises, I only used the web tool. However, I used the guide linked in our course modules to get acquainted with the package and was able to produce the results I needed. It wasn't too different from the flow of using the web app which made the learning curve a lot more manageable.
+
+## Supporting my Results
+
+Unfortunately because I'd spent a lot of my time trying to figure out which data was correct (and sometimes even restarting my pipelines), I was unable to have my ORA results match the findings of the paper entirely. Some of the annotations that came up had almost nothing to do with the findings of the paper which had me confused. However, I believe that I did carry out the analysis correctly and there must've been either an issue with the algorithms I used for my data, or the fitting I had done.
+
+I guess one bad omen from assignment 1 was that the data I was working with showed almost no change pre- and post-normalization, hinting that what was uploaded as "raw" probably was already normalized...
+
 # Conclusions
 
+I was able to complete the main parts of the assignment, but I did spend lots of time on parts that, looking back, feel quite trivial. For example, I spent a couple of hours trying to figure out what methods were used by the authors (a lot of this was spent scouring the supplementary materials), but in the end, continued with what I had after consulting with the professor during office hours.
+
+I learned a lesson in my time management, but also this experience tells me that I need to dive further into the mathematical background/reasoning behind some choices we make when using these pipelines (i.e., constructing the design matrix for the DE analysis). I think that if I had a better understanding of these things, I would've been able to troubleshoot my issues more effectively.
 
 # What's Next?
 
