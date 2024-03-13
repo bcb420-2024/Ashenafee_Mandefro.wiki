@@ -42,6 +42,12 @@ Additionally, since I did not include an MDS plot in Assignment 1, I included on
 
 Assignment 2 required creation of a dispersion plot and a mean-variance plot, both of which were straightforward to produce given the instructions from the lecture material. Initially I faced difficulty with my dispersion plot, where I had a sparse amount of data points on the plot. However, I noticed that I was plotting the wrong data only after rewatching the lecture material and discussing with friends.
 
+### Highlighting Genes of Interest
+
+This step was a stressful one because I couldn't find my genes of interest in the cleaned dataset initially, which made me worry that I did something wrong in the data cleaning process. However, I used the HGNC and Ensembl to see what other synonyms exist for the gene symbols I was initially querying with and luckily some of the synonyms showed up in my cleaned data.
+
+For example, `PERK` was a symbol I was searching for in the data but couldn't find. I looked for it on the HGNC website, but couldn't find any working synonyms, with the results only showing me `PERK` and `PEK`. In a last ditch effort, I searched for the gene on the Ensembl website and found that it has `EIF2AK3` as a synonym (which also links to the HGNC website, weirdly enough). I searched for `EIF2AK3` in my cleaned data and found that it was there, which was a huge relief.
+
 # Conclusions
 
 
