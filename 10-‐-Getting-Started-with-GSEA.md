@@ -10,7 +10,7 @@ Complete the 5th journal-associated homework assignment.
 
 |   Estimated    |   Actual    |
 | -------------- | ----------- |
-|  120 minutes   |  minutes |
+|  120 minutes   | 160 minutes |
 
 # Content
 
@@ -83,20 +83,27 @@ Given that the time crunch is really on, I didn't notice that the command is the
 **Gene Set**: HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION%MSIGDB_C2%HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION
 
 - 3063 / 5416 gene sets are upregulated in this subtype
+- 1518 gene sets are significant at FDR < 25%
+- 825 gene sets are significantly enriched at nominal pvalue < 1%
+- 1182 gene sets are significantly enriched at nominal pvalue < 5%
 
 **3. What is the top gene set returned for the Immunoreactive subtype?**
 
 - **Gene Set**: HALLMARK_INTERFERON_ALPHA_RESPONSE%MSIGDB_C2%HALLMARK_INTERFERON_ALPHA_RESPONSE
 
 - 2353 / 5416 gene sets are upregulated in this subtype
+- 1347 gene sets are significantly enriched at FDR < 25%
+- 733 gene sets are significantly enriched at nominal pvalue < 1%
+- 1071 gene sets are significantly enriched at nominal pvalue < 5%
 
 ### Mesenchymal Subtype
 
 **1. What is its pvalue, ES, NES and FDR associated with it.**
 
-- 1518 gene sets are significant at FDR < 25%
-- 825 gene sets are significantly enriched at nominal pvalue < 1%
-- 1182 gene sets are significantly enriched at nominal pvalue < 5%
+- **P-Value**: 0.0
+- **ES**: 0.8635254
+- **NES**: 2.5444539
+- **FDR**: 0.0
 
 **2. How many genes in its leading edge?**
 
@@ -112,9 +119,10 @@ There are **146** genes in the leading edge of the gene set.
 
 **1. What is its pvalue, ES, NES and FDR associated with it.**
 
-- 1347 gene sets are significantly enriched at FDR < 25%
-- 733 gene sets are significantly enriched at nominal pvalue < 1%
-- 1071 gene sets are significantly enriched at nominal pvalue < 5%
+- **P-Value**: 0.0
+- **ES**: -0.85694104
+- **NES**: -2.8643172
+- **FDR**: 0.0
 
 **2. How many genes in its leading edge?**
 
