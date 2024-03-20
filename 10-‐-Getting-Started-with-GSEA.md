@@ -26,7 +26,7 @@ Similar to how the instructions have their setup, I created a directory in my co
 
 After setting up the executables I would need, I created a new `.R` file in my "Homework 5" folder which would house all the code I needed to perform this analysis. Initially, the code consisted of the same code provided on the guide. However, I added my own comments after understanding (or at least, thinking I understood) the code to make it more of a learning opportunity.
 
-Eventually, I decided to create an RMarkdown document because I wanted to document my thought process and workflow as I went through this homework piece and learned how to use GSEA.
+Eventually, I decided to create an RMarkdown document because I wanted to document my thought process and workflow as I went through this homework piece and learned how to use GSEA. You can access the RMarkdown code [here](https://github.com/bcb420-2024/Ashenafee_Mandefro/blob/main/Homework%205/GSEA.Rmd).
 
 ## Errors
 
