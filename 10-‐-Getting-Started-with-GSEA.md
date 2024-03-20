@@ -39,8 +39,35 @@ OpenJDK 64-Bit Server VM (build 11.0.20.1+1-post-Ubuntu-0ubuntu122.04, mixed mod
 Error: could not open `/home/rstudio/projects/Homework_5/GSEA/gsea.args'
 ```
 
-# Conclusions
+I'm not entirely sure what the issue is and it's a bit stressful to debug considering the deadline is soon and the immediate thought is completing my exploration of GSEA on time.
 
+## Insights
+
+### General
+
+**1. Explain the reasons for using each of the above parameters.**
+
+**2. What is the top gene set returned for the Mesenchymal sub type?**
+
+**3. What is the top gene set returned for the Immunoreactive subtype?**
+
+### Mesenchymal Subtype
+
+**1. What is its pvalue, ES, NES and FDR associated with it.**
+
+**2. How many genes in its leading edge?**
+
+**3. What is the top gene associated with this geneset.**
+
+### Immunoreactive Subtype
+
+**1. What is its pvalue, ES, NES and FDR associated with it.**
+
+**2. How many genes in its leading edge?**
+
+**3. What is the top gene associated with this geneset.**
+
+# Conclusions
 
 
 # What's Next?
