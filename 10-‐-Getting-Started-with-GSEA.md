@@ -45,6 +45,29 @@ To try and get past this, my approach was to download the recommended image whic
 
 After trying to install the R extension in VS Code for this container, it kept on hanging so I gave up in the interest of time and went back to trying to hash out my problems with GSEA.
 
+## Solution
+
+It turns out I misread the instructions in the GSEA guide and did not include the entire `GSEA_4.3.3` folder in my working environment which prevented the shell script from accessing the `.jar`. This makes a lot of sense and I'm not sure why I overlooked it because earlier I was wondering how the shell script even finds the `.jar` if all I needed was it.
+
+However, after figuring out the command I needed to run, I was worried because I had WARNING messages showing up in my Docker instance. Out of fear, I prematurely stopped the analysis since there was no indication it was still working, and took the command and ran it in my local terminal. The command I ran was:
+
+```sh
+./GSEA_4.3.3/gsea-cli.sh GSEAPreRanked -gmx ./generated_data/gsea/Human_GOBP_AllPathways_no_GO_iea_March_01_2021_symbol.gmt -rnk ./data/MesenvsImmuno_RNASeq_ranks.rnk -collapse false -nperm 1000 -scoring_scheme weighted -rpt_label  Mesen_vs_Immuno   -plot_top_x 20 -rnd_seed 12345  -set_max 200  -set_min 15 -zip_report false   -out ./generated_data/gsea  > gsea_output.txt
+```
+
+Which is the default command given in the initial guide to GSEA. After I get output from this and the command finishes executing, I will modify the parameters to adhere to the specifications of this homework set.
+
+## Results
+
+After having more patience, my initial GSEA run finished and I did it again but with the instructions given in the 
+homework. This means I limited the gene set size to be between 15 and 200, inclusive. I also ensured to make this a gene set permutation type of analysis.
+
+```sh
+./GSEA_4.3.3/gsea-cli.sh GSEAPreRanked -gmx ./generated_data/gsea/Human_GOBP_AllPathways_no_GO_iea_March_01_2021_symbol.gmt -rnk ./data/MesenvsImmuno_RNASeq_ranks.rnk -collapse false -nperm 1000 -scoring_scheme weighted -rpt_label  Mesen_vs_Immuno -plot_top_x 20 -rnd_seed 12345  -set_max 200  -set_min 15 -zip_report false   -out ./generated_data/gsea > GSEA_Out_Homework_2.txt
+```
+
+Given that the time crunch is really on, I didn't notice that the command is the exact same when I set the parameters as was indicated by the homework instructions. Sadly, I prematurely deleted the results of my first run earlier to 'clean up' for the homework results, but didn't know they'd be the same thing, leading to me running the same analysis again.
+
 ## Insights
 
 ### General
