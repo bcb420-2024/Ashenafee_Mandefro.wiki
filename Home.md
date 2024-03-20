@@ -20,6 +20,7 @@ You can access my journal logs by going through this course's content below:
 7. [[Searching for and selecting an annotation source | 7 ‐ Searching for and selecting an annotation source]]
 8. [[Getting acquainted with using G:Profiler | 8 ‐ Getting acquainted with using G:Profiler]]
 9. [[Working through Assignment 2 | 9 ‐ Working through Assignment 2]]
+10. [[Getting Started with GSEA | 10 ‐ Getting Started with GSEA]]
 
 # License
 
