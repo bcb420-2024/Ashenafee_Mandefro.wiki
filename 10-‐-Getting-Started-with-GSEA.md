@@ -43,6 +43,8 @@ I'm not entirely sure what the issue is and it's a bit stressful to debug consid
 
 To try and get past this, my approach was to download the recommended image which has the GSEA application available. However, my laptop ran out of storage mid-pull (256 GB is off the table next time I buy a device)... This caused the pull to fail towards the end and I spent some time deleting a copious amount of `node_modules` folders in my development folder to free up space and clone the image for use.
 
+After trying to install the R extension in VS Code for this container, it kept on hanging so I gave up in the interest of time and went back to trying to hash out my problems with GSEA.
+
 ## Insights
 
 ### General
