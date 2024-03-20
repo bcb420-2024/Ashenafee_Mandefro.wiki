@@ -66,7 +66,7 @@ homework. This means I limited the gene set size to be between 15 and 200, inclu
 ./GSEA_4.3.3/gsea-cli.sh GSEAPreRanked -gmx ./generated_data/gsea/Human_GOBP_AllPathways_no_GO_iea_March_01_2021_symbol.gmt -rnk ./data/MesenvsImmuno_RNASeq_ranks.rnk -collapse false -nperm 1000 -scoring_scheme weighted -rpt_label  Mesen_vs_Immuno -plot_top_x 20 -rnd_seed 12345  -set_max 200  -set_min 15 -zip_report false   -out ./generated_data/gsea > GSEA_Out_Homework_2.txt
 ```
 
-Given that the time crunch is really on, I didn't notice that the command is the exact same when I set the parameters as was indicated by the homework instructions. Sadly, I prematurely deleted the results of my first run earlier to 'clean up' for the homework results, but didn't know they'd be the same thing, leading to me running the same analysis again.
+Given that the time crunch is really on, I didn't notice that the command is the exact same when I set the parameters as was indicated by the homework instructions. Sadly, I prematurely deleted the results of my first run earlier to 'clean up' for the homework results, but didn't know they'd be the same thing, leading to me running the same analysis again. I'm extremely thankful for the results being accessible via a webpage output as I do not think I would have been able to create parsers for raw data under a time crunch.
 
 ## Insights
 
@@ -74,28 +74,61 @@ Given that the time crunch is really on, I didn't notice that the command is the
 
 **1. Explain the reasons for using each of the above parameters.**
 
-**2. What is the top gene set returned for the Mesenchymal sub type?**
+- `set_max` and `set_min` are used to limit the gene set size to be between 15 and 200, inclusive. This is done to ensure that the gene sets are not too large or too small, which could lead to false positives or negatives.
+    - `set_max` is used to set the maximum gene set size. Modifying this to 200 will help reduce the time that the analysis takes (because there's less to analyze) as it is more stringent than the default of 500. Furthermore it ensures the terms are not too broad.
+    - `set_min` is used to set the minimum gene set size. Similar to `set_max`, setting this to 15 means we exclude a number of results (thus taking less analysis time). This acts to ensure the terms we are looking at are not too specific/narrow.
+
+**2. What is the top gene set returned for the Mesenchymal subtype?**
+
+**Gene Set**: HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION%MSIGDB_C2%HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION
+
+- 3063 / 5416 gene sets are upregulated in this subtype
 
 **3. What is the top gene set returned for the Immunoreactive subtype?**
+
+- **Gene Set**: HALLMARK_INTERFERON_ALPHA_RESPONSE%MSIGDB_C2%HALLMARK_INTERFERON_ALPHA_RESPONSE
+
+- 2353 / 5416 gene sets are upregulated in this subtype
 
 ### Mesenchymal Subtype
 
 **1. What is its pvalue, ES, NES and FDR associated with it.**
 
+- 1518 gene sets are significant at FDR < 25%
+- 825 gene sets are significantly enriched at nominal pvalue < 1%
+- 1182 gene sets are significantly enriched at nominal pvalue < 5%
+
 **2. How many genes in its leading edge?**
 
+There are **146** genes in the leading edge of the gene set.
+
 **3. What is the top gene associated with this geneset.**
+
+| Gene | Rank |
+| ---- | ---- |
+| FBN1 | 4    |
 
 ### Immunoreactive Subtype
 
 **1. What is its pvalue, ES, NES and FDR associated with it.**
 
+- 1347 gene sets are significantly enriched at FDR < 25%
+- 733 gene sets are significantly enriched at nominal pvalue < 1%
+- 1071 gene sets are significantly enriched at nominal pvalue < 5%
+
 **2. How many genes in its leading edge?**
+
+There are **79** genes in the leading edge of the gene set.
 
 **3. What is the top gene associated with this geneset.**
 
+| Gene | Rank |
+| ---- | ---- |
+| PROCR | 1960 |
+
 # Conclusions
 
+I must get to doing things on time because I lost a lot of the learning potential by rushing to get things done. However, I do believe I can revisit this for future assignments in this course.
 
 # What's Next?
 
