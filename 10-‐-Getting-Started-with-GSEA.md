@@ -41,6 +41,8 @@ Error: could not open `/home/rstudio/projects/Homework_5/GSEA/gsea.args'
 
 I'm not entirely sure what the issue is and it's a bit stressful to debug considering the deadline is soon and the immediate thought is completing my exploration of GSEA on time.
 
+To try and get past this, my approach was to download the recommended image which has the GSEA application available. However, my laptop ran out of storage mid-pull (256 GB is off the table next time I buy a device)... This caused the pull to fail towards the end and I spent some time deleting a copious amount of `node_modules` folders in my development folder to free up space and clone the image for use.
+
 ## Insights
 
 ### General
