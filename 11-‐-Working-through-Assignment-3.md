@@ -31,6 +31,29 @@ As I got into writing new R code for this assignment, I had to re-configure the 
 
 From Lecture 10, I know that the gene sets available with GSEA are not the most recent and, as a result, lack some data. Through the lecture's guidance, I wrote a function for downloading the latest gene set from the Bader Lab (that adheres to our requirements). This function is only called if no `*.gmt` files exist in the `data/` directory.
 
+### Building the GSEA Command
+
+Since GSEA doesn't directly have an R interface, I constructed the locations of files/directories I would be working from by defining a variable for each, including:
+
+- `gsea_executable`
+- `gmt_file`
+- `rank_file`
+- `gsea_analysis_name`
+- `gsea_output_dir`
+
+However once it got to running the command, I kept running into the error below:
+```bash
+openjdk version "11.0.20.1" 2023-08-24
+OpenJDK Runtime Environment (build 11.0.20.1+1-post-Ubuntu-0ubuntu122.04)
+OpenJDK 64-Bit Server VM (build 11.0.20.1+1-post-Ubuntu-0ubuntu122.04, mixed mode)
+Error: could not open `/home/rstudio/projects
+/home/rstudio/projects
+3/downloads/GSEA_4.3.3/gsea.args'
+```
+I'd suspected this was happening because my working directory had a space in the name (`/home/rstudio/projects/Assignment 3/`), but I didn't want to resort to changing the folder name as my first problem solving attempt. I used `sprintf` instead of `paste` to construct the command, and included single quotes to keep the space as a part of the larger argument it occurred in, but I kept facing the error above. I then came across `shQuote` which is a base R function that quotes "a string to be passed to an operating system shell," but this didn't work, even if I used it in conjunction with `sprintf`. Eventually I chose to rename my working directory to `Assignment_3` and the GSEA analysis begun.
+
+From my experience in [Homework 5](https://github.com/bcb420-2024/Ashenafee_Mandefro/wiki/10-%E2%80%90-Getting-Started-with-GSEA), I know that this analysis will take a bit to run, so I just left it alone since my goal is to see if I've got everything working up until this stage anyways.
+
 # Conclusions
 
 # What's Next?
