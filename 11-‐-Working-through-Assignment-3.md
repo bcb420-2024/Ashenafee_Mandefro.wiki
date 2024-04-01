@@ -54,9 +54,24 @@ I'd suspected this was happening because my working directory had a space in the
 
 From my experience in [Homework 5](https://github.com/bcb420-2024/Ashenafee_Mandefro/wiki/10-%E2%80%90-Getting-Started-with-GSEA), I know that this analysis will take a bit to run, so I just left it alone since my goal is to see if I've got everything working up until this stage anyways.
 
+### Parsing GSEA Results
+
+Like the questions we were asked in Homework 5, I looked for a way to parse that information in R from the GSEA results. I noticed that the "pretty" version of the results (i.e., the format accessible via the `index.html` file) get their data from the multiple `.tsv` files generated from the analysis. I loaded the overall reports for both conditions and computed the following values:
+
+- Total Gene Sets
+- Gene Sets (FDR < 25%)
+- Gene Sets (p-value < 1%)
+- Gene Sets (p-value < 5%)
+
+I used these values to answer the questions outlined in the assignment handout.
+
 # Questions
 
-1. When it asks for the method of GSEA, would the methods be listed under the lecture slides in the table that showed the citations for each tool/technique?
+1. ~~When it asks for the method of GSEA, would the methods be listed under the lecture slides in the table that showed the citations for each tool/technique?~~
+
+I did not ask this to the Professor, but after re-watching lecture 10 I believe that the methods of gene set enrichment analysis do come from the table shown in lecture. Examples are GSEA and GSVA.
+
+2. How do I figure out which condition is `na_pos` and which is `na_neg` from the GSEA results?
 
 # Conclusions
 
