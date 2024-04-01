@@ -54,6 +54,10 @@ I'd suspected this was happening because my working directory had a space in the
 
 From my experience in [Homework 5](https://github.com/bcb420-2024/Ashenafee_Mandefro/wiki/10-%E2%80%90-Getting-Started-with-GSEA), I know that this analysis will take a bit to run, so I just left it alone since my goal is to see if I've got everything working up until this stage anyways.
 
+# Questions
+
+1. When it asks for the method of GSEA, would the methods be listed under the lecture slides in the table that showed the citations for each tool/technique?
+
 # Conclusions
 
 # What's Next?
