@@ -65,6 +65,16 @@ Like the questions we were asked in Homework 5, I looked for a way to parse that
 
 I used these values to answer the questions outlined in the assignment handout.
 
+# Issues
+
+## Overheating
+
+*I'm making this entry from my phone*
+
+For some reason when doing my work, my laptop had CPU temperatures of over 100°C... To avoid any permanent damage to my device, I've had to leave it off for a bit (right now it's just sitting while it cools down) since the heat is also causing battery to drain extremely quickly.
+
+This doesn't happen often but when it has, I've had to hit pause on my work. It's surprising because usually it's handled tough workloads (M1 MacBook Air, which already is surprising for what it can take) but when it grinds to a halt, it's out of commission! I hope this doesn't push me too far off track for completing this assignment.
+
 # Questions
 
 1. ~~When it asks for the method of GSEA, would the methods be listed under the lecture slides in the table that showed the citations for each tool/technique?~~
