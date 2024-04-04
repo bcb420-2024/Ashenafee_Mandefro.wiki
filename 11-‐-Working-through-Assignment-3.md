@@ -109,6 +109,9 @@ It also returned the location of the Cytoscape log (a bunch of Java errors) but 
 java.lang.Exception: Error parsing Filter JSON
 ```
 
+After messing around with the Swagger interface, I found out that I had to include the `name` parameter in the top level of the JSON request, and send it off using `jsonlite::fromJSON(...)` instead of passing either of a list, string, or output from `toJSON` as the request body. Below is the working implementation:
+![image](https://github.com/bcb420-2024/Ashenafee_Mandefro/assets/20289287/b941e5fa-d757-4016-a971-ad72d9b2e608)
+
 # Issues
 
 ## Overheating
