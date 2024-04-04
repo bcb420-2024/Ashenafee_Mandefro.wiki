@@ -81,6 +81,14 @@ The content from the guides was not enough to get through the pipeline, at least
 
 In my analysis thus far, I have used all of the functions except `export_enrichment_map` because there is no straightforward way for Docker to communicate with files created on the host system. This is a side effect of the separate filesystems between the two. My idea for the future is to use relative paths (i.e., like `~/` on UNIX-based systems) to move the file into the shared volume between the host and the container. As a result of this hiccup, I could not fully automate this portion, but have discussed with Professor Isserlin during office hours and she had also mentioned this would be an issue (and could be overlooked for this portion).
 
+### Creating a Cleaned Figure
+
+My network had messy outputs and a lot of overlapping annotations to start with, and terms did not seem like they clustered according to up/downregulation. It wasn't immediately clear how to automate a way to select the "nice" parts of my network. To get the hang of what methods to use for this filtering, I used the Cytoscape desktop app to play around with filters until I settled on one that selected the nodes I was interested in.
+
+**Topology Filter**: Select Nodes with at least 3 neighbours within 3 units of distance.
+
+My next goal was to translate this into a CyREST command to add to my automation workflow. The issue with this though is when trying to use the filter command via CyREST, I can't figure out how a JSON string should be formatted to avoid errors on whether my input is a "correct" JSON or not.
+
 # Issues
 
 ## Overheating
