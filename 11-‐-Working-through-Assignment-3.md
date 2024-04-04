@@ -93,7 +93,21 @@ My next goal was to translate this into a CyREST command to add to my automation
 - Using `RCy3::commandPOST` to send my request.
 - Using `RCy3::commandGET` to send my request.
 
-Nothing has worked and it's weird because the command prompt within Cytoscape executes the function as I expect it to. I believe the issue comes down to encoding through the web request, but I've got no idea how to get past this...
+Nothing has worked and it's weird because the command prompt within Cytoscape executes the function as I expect it to. I believe the issue comes down to encoding through the web request, but I've got no idea how to get past this... In looking at the response from `httr`, I have the following:
+
+Error Type:
+```
+urn:cytoscape:ci:cyrest-core:v1:handle-json-command:errors:2
+```
+
+It also returned the location of the Cytoscape log (a bunch of Java errors) but I don't think those errors are useful to me beyond the content below because they dive into Cytoscape's implementation - something I can't control:
+
+```
+2024-04-04 11:09:39,019 [qtp1972563742-2832] ERROR org.cytoscape.application.userlog - Error parsing Filter JSON
+2024-04-04 11:09:39,020 [qtp1972563742-2832] ERROR org.cytoscape.application.userlog - Task (org.cytoscape.command.internal.CommandExecutorTask@463748b3) status: Error parsing Filter JSON
+2024-04-04 11:09:39,021 [qtp1972563742-2832] ERROR org.cytoscape.application.userlog - Exception executing task: Error parsing Filter JSON
+java.lang.Exception: Error parsing Filter JSON
+```
 
 # Issues
 
