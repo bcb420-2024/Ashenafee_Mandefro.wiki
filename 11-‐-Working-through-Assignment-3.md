@@ -87,7 +87,13 @@ My network had messy outputs and a lot of overlapping annotations to start with,
 
 **Topology Filter**: Select Nodes with at least 3 neighbours within 3 units of distance.
 
-My next goal was to translate this into a CyREST command to add to my automation workflow. The issue with this though is when trying to use the filter command via CyREST, I can't figure out how a JSON string should be formatted to avoid errors on whether my input is a "correct" JSON or not.
+My next goal was to translate this into a CyREST command to add to my automation workflow. The issue with this though is when trying to use the filter command via CyREST, I can't figure out how a JSON string should be formatted to avoid errors on whether my input is a "correct" JSON or not. So far, I have tried:
+
+- Using `httr` to manually create my `POST` request to execute the `filter create` command.
+- Using `RCy3::commandPOST` to send my request.
+- Using `RCy3::commandGET` to send my request.
+
+Nothing has worked and it's weird because the command prompt within Cytoscape executes the function as I expect it to. I believe the issue comes down to encoding through the web request, but I've got no idea how to get past this...
 
 # Issues
 
