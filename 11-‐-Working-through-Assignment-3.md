@@ -65,6 +65,22 @@ Like the questions we were asked in Homework 5, I looked for a way to parse that
 
 I used these values to answer the questions outlined in the assignment handout.
 
+## Working with Cytoscape
+
+I want to get the bonus marks for automation for this assignment, and since I've already automated the GSEA step, I will try and do the same with the bits involving Cytoscape. I watched the lectures for Week 11 and used the [labs](https://risserlin.github.io/CBW_pathways_workshop_R_notebooks/create-enrichment-map-from-r-with-gprofiler-results.html#create-enrichment-map-from-r-with-gprofiler-results) from the Bioinformatics.ca website to guide me through this process.
+
+### Functions I Made
+
+The content from the guides was not enough to get through the pipeline, at least on the automation side. However, this was expected considering a bonus likely requires extra work/exploration. To accomplish the automation, I created the following functions:
+
+- `ping_cytoscape`
+- `install_cytoscape_apps`
+- `upload_data_to_cytoscape`
+- `create_enrichment_map`
+- `export_enrichment_map`
+
+In my analysis thus far, I have used all of the functions except `export_enrichment_map` because there is no straightforward way for Docker to communicate with files created on the host system. This is a side effect of the separate filesystems between the two. My idea for the future is to use relative paths (i.e., like `~/` on UNIX-based systems) to move the file into the shared volume between the host and the container. As a result of this hiccup, I could not fully automate this portion, but have discussed with Professor Isserlin during office hours and she had also mentioned this would be an issue (and could be overlooked for this portion).
+
 # Issues
 
 ## Overheating
