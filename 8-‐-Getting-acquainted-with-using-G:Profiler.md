@@ -179,7 +179,7 @@ This assignment was a nice, simple introduction to using G:Profiler. I liked how
 
 # What's Next?
 
-- [ ] Work on Assignment 2.
+- [x] [[Work on Assignment 2. | 9 ‐ Working through Assignment 2]]
 
 # References
 
