@@ -59,7 +59,7 @@ Getting into the rhythm of this course is getting interesting, especially since 
 
 # What's Next?
 
-- [ ] Study for the quiz next week on R by going through the course materials.
+- [x] Study for the quiz next week on R by going through the course materials.
 
 # License
 
