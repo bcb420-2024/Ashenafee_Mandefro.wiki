@@ -162,7 +162,7 @@ However, this also led me to explore many new sources/apps/tools that I never wo
 
 # What's Next?
 
-- [ ] Catch up with lectures
+- [x] Catch up with lectures
 
 # License
 
