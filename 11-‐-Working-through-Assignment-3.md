@@ -122,6 +122,12 @@ For some reason when doing my work, my laptop had CPU temperatures of over 100°
 
 This doesn't happen often but when it has, I've had to hit pause on my work. It's surprising because usually it's handled tough workloads (M1 MacBook Air, which already is surprising for what it can take) but when it grinds to a halt, it's out of commission! I hope this doesn't push me too far off track for completing this assignment.
 
+## Memory Issues
+
+<img width="539" alt="image" src="https://github.com/bcb420-2024/Ashenafee_Mandefro/assets/20289287/991c63b0-e8d4-410d-b41e-cdc2e745fa1d">
+
+I think my laptop is fast-tracking an explosive end of life :/
+
 # Questions
 
 1. ~~When it asks for the method of GSEA, would the methods be listed under the lecture slides in the table that showed the citations for each tool/technique?~~
