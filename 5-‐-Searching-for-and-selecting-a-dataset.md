@@ -79,8 +79,8 @@ Overall, it was pretty useful to learn how to access data using the GEO database
 
 # What's Next?
 
-- [ ] Look into the requirements of Assignment 1 to see if the dataset adheres to it (while waiting for feedback).
-- [ ] Potentially list substitute datasets in case the current one doesn't work out.
+- [x] Look into the requirements of Assignment 1 to see if the dataset adheres to it (while waiting for feedback).
+- [x] Potentially list substitute datasets in case the current one doesn't work out.
 
 # License
 
