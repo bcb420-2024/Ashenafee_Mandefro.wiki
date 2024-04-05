@@ -88,7 +88,7 @@ I'm glad I was able to get through this assignment, but I'm a bit disappointed t
 
 # What's Next?
 
-- [ ] Catch up with this week's lectures.
+- [x] Catch up with this week's lectures.
 
 # License
 
