@@ -45,7 +45,7 @@ Since it was more painless to set up on MacBook, I didn't learn too much aside f
 
 # What's Next?
 
-- [ ] Begin going through the R basics course content.
+- [x] Begin going through the R basics course content.
 
 # License
 
