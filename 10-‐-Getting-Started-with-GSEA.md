@@ -140,7 +140,7 @@ I must get to doing things on time because I lost a lot of the learning potentia
 
 # What's Next?
 
-- [ ] Work on Assignment 2.
+- [x] [[Work on Assignment 2. | 9 ‐ Working through Assignment 2]]
 
 
 # License
