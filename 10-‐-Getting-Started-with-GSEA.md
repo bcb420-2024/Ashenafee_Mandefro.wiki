@@ -1,10 +1,10 @@
 # Introduction
 
-
+This journal entry will discuss my first exposure to performing a gene-set enrichment analysis (GSEA).
 
 ## Objective
 
-Complete the 5th journal-associated homework assignment.
+Complete the [5th journal-associated homework assignment](https://q.utoronto.ca/courses/336715/assignments/1209001) and learn how to interpret GSEA results.
 
 ## Time Commitment
 
