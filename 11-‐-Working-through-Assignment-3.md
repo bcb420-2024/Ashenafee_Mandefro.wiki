@@ -9,9 +9,9 @@ I will take the information I found on my dataset in [Assignment 2](https://gith
 
 ## Time Commitment
 
-|   Estimated    |   Actual    |
-| -------------- | ----------- |
-|  360 minutes   | ... minutes |
+|   Estimated    |   Actual     |
+| -------------- | ------------ |
+|  360 minutes   | 700+ minutes (😔) |
 
 # Content
 
