@@ -130,6 +130,10 @@ This doesn't happen often but when it has, I've had to hit pause on my work. It'
 
 I think my laptop is fast-tracking an explosive end of life :/
 
+## Knitting
+
+My final submission won't knit. There's not much time left before the deadline so I have just mentioned this in the Quercus. If I get something knitting I will re-upload, but at this point, all the hassle of trying automation has probably been cancelled out by the compounding late penalty.
+
 # Questions
 
 1. ~~When it asks for the method of GSEA, would the methods be listed under the lecture slides in the table that showed the citations for each tool/technique?~~
