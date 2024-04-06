@@ -112,6 +112,8 @@ java.lang.Exception: Error parsing Filter JSON
 After messing around with the Swagger interface, I found out that I had to include the `name` parameter in the top level of the JSON request, and send it off using `jsonlite::fromJSON(...)` instead of passing either of a list, string, or output from `toJSON` as the request body. Below is the working implementation:
 ![image](https://github.com/bcb420-2024/Ashenafee_Mandefro/assets/20289287/b941e5fa-d757-4016-a971-ad72d9b2e608)
 
+Another issue I kept running into was setting up the parameters correctly, even in R. My issues were mainly around the level of nesting to use since R requires I use some assortment of `list()` to achieve a JSON-like structure. To get a first step though, I begun to use `curl` to format my requests quickly from the command line, and then try and port them over in R. This was a good decision because the Swagger UI in Cytoscape is pretty slow and buggy, so I'm glad to have a more reliable and efficient option.
+
 # Issues
 
 ## Overheating
